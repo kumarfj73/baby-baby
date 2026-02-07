@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💚</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&family=Dancing+Script:wght@700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Animated Background Elements -->
+    <div class="leaves-container" id="leaves"></div>
+    <div class="floating-hearts" id="hearts"></div>
+    <div class="sparkles" id="sparkles"></div>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="" type="audio/mpeg">
+    </audio>
+
+    <!-- Music Control -->
+    <div class="music-control">
+        <button class="music-btn" onclick="toggleMusic()" id="musicBtn">
+            <i class="fas fa-music"></i>
+            <span class="music-text">Play Music</span>
+        </button>
+        <div class="volume-control">
+            <input type="range" min="0" max="100" value="30" class="volume-slider" id="volumeSlider">
+        </div>
+    </div>
+
+    <!-- Navigation Dots -->
+    <div class="page-dots">
+        <span class="dot active" data-page="1"></span>
+        <span class="dot" data-page="2"></span>
+        <span class="dot" data-page="3"></span>
+        <span class="dot" data-page="4"></span>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Page 1: Welcome -->
+        <section id="page1" class="page active">
+            <div class="page-content page1-content">
+                <div class="header-wrapper">
+                    <div class="leaf-decoration left"></div>
+                    <div class="header-main">
+                        <h1 class="main-title">For My <span class="highlight">Sweet Girl</span></h1>
+                        <div class="subtitle">A digital love letter just for you 💚</div>
+                    </div>
+                    <div class="leaf-decoration right"></div>
+                </div>
+
+                <div class="photo-display">
+                    <div class="photo-frame cute-frame">
+                        <div class="frame-corner tl"></div>
+                        <div class="frame-corner tr"></div>
+                        <div class="frame-corner bl"></div>
+                        <div class="frame-corner br"></div>
+                        <img src="" alt="Our Photo" class="our-photo" id="ourPhoto">
+                        <div class="polaroid-effect"></div>
+                    </div>
+                    <div class="photo-caption">My favorite person ✨</div>
+                </div>
+
+                <div class="love-quote">
+                    <p>"In your eyes, I found my home."</p>
+                </div>
+
+                <button class="next-btn elegant-btn" onclick="nextPage()">
+                    <span>Begin Our Story</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- Page 2: Love Letter (No points) -->
+        <section id="page2" class="page">
+            <div class="page-content page2-content">
+                <div class="letter-header">
+                    <div class="envelope-icon">
+                        <i class="fas fa-envelope-open-text"></i>
+                    </div>
+                    <h2 class="page-title">My Love Letter</h2>
+                    <div class="letter-date">Just for you</div>
+                </div>
+
+                <div class="letter-container">
+                    <div class="letter-paper">
+                        <div class="letter-content">
+                            <p class="greeting">My Love,</p>
+
+                            <p>I have desired you violently through our time together and then had to wait.
+                                The chaos which followed after each wait was brutal in its own ways.</p>
+
+                            <p> You will always have my heart, "Regarless" of the situation, after the fights, after all
+                                of it, my heart
+                                still fiutters
+                                like the first time I saw you.</p>
+
+                            <div class="special-memory">
+                                <i class="fas fa-heart"></i>
+                                <p>Your kindness touches my heart every single day.</p>
+                            </div>
+
+                            <p>You're not just my girlfriend, you're my best friend. My love for you grows stronger each
+                                day. </p>
+
+                            <p>As I have always said: "I am what the Gods have made me", and they have made me yours.
+                            </p>
+
+                            <p>You are everything I never knew I needed, and so much more than I ever dreamed of.</p>
+
+                            <div class="signature-block">
+                                <div class="signature-line"></div>
+                                <div class="signature">
+                                    <p>Forever yours,</p>
+                                    <p class="signature-name">Ravneel Kumar</p>
+                                </div>
+                                <div class="seal">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="next-btn elegant-btn" onclick="nextPage()">
+                    <span>Continue</span>
+                    <i class="fas fa-heart"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- Page 3: Valentine's Question -->
+        <section id="page3" class="page">
+            <div class="page-content page3-content">
+                <div class="question-header">
+                    <div class="heart-icon-large">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h2 class="page-title">One Question</h2>
+                    <div class="question-subtitle">From my heart to yours</div>
+                </div>
+
+                <div class="question-display">
+                    <div class="question-box">
+                        <div class="question-text">
+                            <p>Will you be my Valentine?</p>
+                            <p class="sub-question">Today and always?</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="interactive-section">
+                    <div class="buttons-container">
+                        <button class="yes-btn beautiful-btn" id="yesBtn">
+                            <i class="fas fa-heart-circle-check"></i>
+                            <span>YES!</span>
+                        </button>
+
+                        <button class="no-btn tricky-btn" id="noBtn">
+                            <i class="fas fa-heart-crack"></i>
+                            <span>No</span>
+                        </button>
+                    </div>
+
+                    <div class="response-area" id="responseArea">
+                        <div class="response-placeholder">
+                            <i class="fas fa-sparkles"></i>
+                            <p>Your answer will create magic...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 4: Final Page (Simple) -->
+        <section id="page4" class="page">
+            <div class="page-content page4-content">
+                <div class="final-header">
+                    <div class="final-heart">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="final-message-container">
+                        <div class="italic-message">
+                            <p class="italic-text">
+                                Lets make our days special and beautiful to remember for a lifetime. </p>
+                            <p class="italic-text">
+                                With endless love, just for you.. I LOVE YOU JAAN - Ravneel.</p>
+
+                        </div>
+
+                        <div class="thank-you-section">
+                            <p class="thank-you-text">Thank you for being mine.</p>
+                            <p class="final-signature"> 💚</p>
+                        </div>
+                    </div>
+
+                    <div class="final-hearts" id="finalHearts"></div>
+                </div>
+        </section>
+    </div>
+
+    <!-- Floating Text Container -->
+    <div id="floatingText" class="floating-text-container"></div>
+
+    <!-- Confetti Container -->
+    <div id="confettiContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
